@@ -74,13 +74,14 @@
             "app/Helper/corearray.php"
         ],
         "classmap": [
-            "database/seeds",
             "database/factories"
         ]
     },
     "autoload-dev": {
         "psr-4": {
-            "Tests\\": "tests/"
+            "App\\": "app/",
+            "Modules\\": "Modules/",
+            "Database\\Seeders\\": "database/seeders/"
         }
     },
     "minimum-stability": "dev",
